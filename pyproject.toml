@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whatsapp-shop-assistant"
+version = "1.0.0"
+description = "A WhatsApp employee for a small shop: answers the usual questions, takes orders, and hands the customer to a human when it does not understand."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["whatsapp", "shop", "arabic", "egypt", "orders"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+shop-assistant = "shop_assistant:main"
+
+[tool.setuptools]
+py-modules = ["shop_assistant"]
